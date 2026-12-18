@@ -1,0 +1,22 @@
+name: Actualiser les contributions
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 5 * * 1'
+permissions:
+  contents: write
+jobs:
+  graphique:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/activite.py
+      - name: Publier le graphique si les données ont changé
+        run: |
+          git add assets/activite.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Actualiser les contributions GitHub"
+            git push
+          fi

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="254" viewBox="0 0 1080 254">
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop stop-color="#0b1816"/><stop offset="1" stop-color="#103b32"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 0 48 28M0 28 48 0" fill="none" stroke="#76e7b0" stroke-opacity=".13"/>
+    </pattern>
+    <g id="server" stroke="#83e9b5" stroke-linejoin="round" stroke-width="1.6">
+      <path fill="#102c27" d="M-91 0v19L0 68l91-49V0Z"/>
+      <path fill="#195044" d="M-91 0 0-49 91 0 0 49Z"/>
+      <path d="M0 49v19m14-18 25-13" stroke-width="3"/>
+      <path d="M-76 18l4 2m4 2 4 2m4 2 4 2" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect width="1080" height="254" rx="18" fill="url(#bg)"/>
+  <path d="M600 0h480v254H600Z" fill="url(#grid)"/>
+  <g stroke="#65dba5" fill="none" stroke-width="2">
+    <path d="M615 184l72-42 85 48 100-57 105 60 103-59M677 0l100 58 99-56M950 88l75-44 55 31"/>
+    <g fill="#a3ffce" stroke="#246652" stroke-width="4">
+      <circle cx="615" cy="184" r="7"/><circle cx="687" cy="142" r="7"/><circle cx="977" cy="193" r="7"/><circle cx="1025" cy="44" r="7"/>
+    </g>
+  </g>
+  <use href="#server" x="858" y="156"/><use href="#server" x="858" y="119"/><use href="#server" x="858" y="82"/>
+  <path fill="#9cf6c8" d="M826 82l32-17 32 17-32 17Z"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="54" y="65" font-family="monospace" font-size="19" letter-spacing="3" fill="#9cf6c8">@VITOFF22</text>
+    <text x="50" y="143" font-weight="700" font-size="76" letter-spacing="-3" fill="#f3fff8">Julien Fretille</text>
+    <text x="54" y="196" font-size="28" fill="#b0eace">Systèmes, réseaux et automatisation</text>
+  </g>
+</svg>
